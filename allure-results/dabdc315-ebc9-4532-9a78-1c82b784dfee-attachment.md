@@ -1,0 +1,1879 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Ganesh.spec.js >> Frame2 Enter all
+- Location: tests\Ganesh.spec.js:386:5
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: page.goto: Test timeout of 30000ms exceeded.
+Call log:
+  - navigating to "https://www.hyrtutorials.com/p/frames-practice.html", waiting until "load"
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic:
+          - generic:
+            - list:
+              - listitem [ref=e6]:
+                - link "" [ref=e7] [cursor=pointer]:
+                  - /url: https://www.facebook.com/HYRTutorials/
+              - listitem [ref=e8]:
+                - link "" [ref=e9] [cursor=pointer]:
+                  - /url: https://twitter.com/hyrtutorials
+              - listitem [ref=e10]:
+                - link "" [ref=e11] [cursor=pointer]:
+                  - /url: https://github.com/YadaGiriReddy/
+              - listitem [ref=e12]:
+                - link "" [ref=e13] [cursor=pointer]:
+                  - /url: https://www.instagram.com/hyrtutorials/
+              - listitem [ref=e14]:
+                - link "" [ref=e15] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/hyrtutorials/
+              - listitem [ref=e16]:
+                - link "" [ref=e17] [cursor=pointer]:
+                  - /url: https://www.youtube.com/hyrtutorials
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - generic [ref=e25]: 
+          - text: Jul 9, 2026
+        - listitem [ref=e26]:
+          - link "Home" [ref=e27] [cursor=pointer]:
+            - /url: https://www.hyrtutorials.com
+        - listitem [ref=e28]:
+          - link "Contact" [ref=e29] [cursor=pointer]:
+            - /url: https://www.hyrtutorials.com/p/contactus.html
+    - generic [ref=e31]:
+      - link "HYR" [ref=e36] [cursor=pointer]:
+        - /url: https://www.hyrtutorials.com/
+        - img "HYR" [ref=e37]
+      - insertion [ref=e42]:
+        - generic [ref=e44]:
+          - generic "These are topics related to the article that might interest you" [ref=e45]: Discover more
+          - link "java" [ref=e46] [cursor=pointer]:
+            - img [ref=e48]
+            - text: java
+          - link "Selenium testing tools" [ref=e50] [cursor=pointer]:
+            - img [ref=e52]
+            - text: Selenium testing tools
+          - link "Automation practice platform" [ref=e54] [cursor=pointer]:
+            - img [ref=e56]
+            - text: Automation practice platform
+          - link "Inline frame tutorial" [ref=e58] [cursor=pointer]:
+            - img [ref=e60]
+            - text: Inline frame tutorial
+          - link "Legal Forms" [ref=e62] [cursor=pointer]:
+            - img [ref=e64]
+            - text: Legal Forms
+          - link "Automation testing resources" [ref=e66] [cursor=pointer]:
+            - img [ref=e68]
+            - text: Automation testing resources
+          - link "Data Management" [ref=e70] [cursor=pointer]:
+            - img [ref=e72]
+            - text: Data Management
+    - generic [ref=e75]:
+      - listitem [ref=e76]:
+        - link " Home" [ref=e77] [cursor=pointer]:
+          - /url: https://www.hyrtutorials.com/
+          - generic [ref=e78]: 
+          - text: Home
+      - list [ref=e81]:
+        - listitem [ref=e82]:
+          - link "Tech News" [ref=e83] [cursor=pointer]:
+            - /url: https://www.hyrtutorials.com/search/label/TechNews
+        - listitem [ref=e84]:
+          - link "Tutorials " [ref=e85] [cursor=pointer]:
+            - /url: https://www.hyrtutorials.com/search/label/Tutorials
+        - listitem [ref=e86]:
+          - link "YouTube Courses " [ref=e87] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e88]:
+          - link "Selenium Practice " [ref=e89] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e90]:
+          - link "Contact" [ref=e91] [cursor=pointer]:
+            - /url: https://www.hyrtutorials.com/p/contactus.html
+    - generic [ref=e92]:
+      - generic [ref=e99]:
+        - heading "Frames Practice" [level=1] [ref=e102]
+        - article [ref=e103]:
+          - generic [ref=e104]:
+            - generic [ref=e105]: "This page is used for practicing iframes in web automation. We have three types of frames in web applications, those are:"
+            - list [ref=e107]:
+              - listitem [ref=e108]:
+                - text: frame - The
+                - generic [ref=e109]: <frame>
+                - text: tag was used in HTML 4 to define one particular window (frame) within a
+                - generic [ref=e110]: <frameset>
+                - text: .
+              - listitem [ref=e111]:
+                - text: frameset - The
+                - generic [ref=e112]: <frameset>
+                - text: tag was used in HTML 4 to define a frameset.
+              - listitem [ref=e113]:
+                - text: iframe - The
+                - generic [ref=e114]: <iframe>
+                - text: tag specifies an inline frame. An inline frame is used to embed another document within the current HTML document.
+            - generic [ref=e115]: Out of these, frame and frameset were no longer being supported in HTML 5. Below we have three frames to practice.
+            - generic [ref=e116]:
+              - generic [ref=e117]:
+                - paragraph [ref=e118]
+                - paragraph [ref=e119]: This textbox is used for entering the text after switching back from frames.
+                - textbox [ref=e120]
+              - generic [ref=e121]:
+                - heading "Frame1:" [level=3] [ref=e122]
+                - iframe [ref=e123]: <p>Your browser does not support iframes.</p>:
+                  - generic [active] [ref=f5e1]:
+                    - generic [ref=f5e2]:
+                      - generic [ref=f5e4]:
+                        - generic [ref=f5e5]:
+                          - generic:
+                            - generic:
+                              - list:
+                                - listitem [ref=f5e6]:
+                                  - link "" [ref=f5e7] [cursor=pointer]:
+                                    - /url: https://www.facebook.com/HYRTutorials/
+                                - listitem [ref=f5e8]:
+                                  - link "" [ref=f5e9] [cursor=pointer]:
+                                    - /url: https://twitter.com/hyrtutorials
+                                - listitem [ref=f5e10]:
+                                  - link "" [ref=f5e11] [cursor=pointer]:
+                                    - /url: https://github.com/YadaGiriReddy/
+                                - listitem [ref=f5e12]:
+                                  - link "" [ref=f5e13] [cursor=pointer]:
+                                    - /url: https://www.instagram.com/hyrtutorials/
+                                - listitem [ref=f5e14]:
+                                  - link "" [ref=f5e15] [cursor=pointer]:
+                                    - /url: https://www.linkedin.com/company/hyrtutorials/
+                                - listitem [ref=f5e16]:
+                                  - link "" [ref=f5e17] [cursor=pointer]:
+                                    - /url: https://www.youtube.com/hyrtutorials
+                        - generic [ref=f5e22]:
+                          - text: 
+                          - combobox [ref=f5e23]:
+                            - option "Menu" [selected]
+                            - option
+                            - option "Home"
+                            - option "Contact"
+                      - generic [ref=f5e25]:
+                        - link "HYR" [ref=f5e30] [cursor=pointer]:
+                          - /url: https://www.hyrtutorials.com/
+                          - img "HYR" [ref=f5e31]
+                        - insertion [ref=f5e36]
+                      - generic [ref=f5e39]:
+                        - listitem [ref=f5e40]:
+                          - link " Home" [ref=f5e41] [cursor=pointer]:
+                            - /url: https://www.hyrtutorials.com/
+                            - generic [ref=f5e42]: 
+                            - text: Home
+                        - generic [ref=f5e44]:
+                          - text:   
+                          - combobox [ref=f5e45]:
+                            - option "Menu"
+                            - option "Tech News"
+                            - option "Tutorials"
+                            - option "- Dot Net"
+                            - option "- SQL"
+                            - option "- Java"
+                            - option "- Testing"
+                            - option "-- Selenium"
+                            - option "-- Automation Testing"
+                            - option "-- Other"
+                            - option "YouTube Courses"
+                            - option "- English"
+                            - option "-- Apache POI"
+                            - option "-- Apache PDFBox"
+                            - option "-- Core Java"
+                            - option "-- CSS Selectors"
+                            - option "-- Extent Reports"
+                            - option "-- JavaScriptExecutor"
+                            - option "-- TestNG"
+                            - option "-- XPath"
+                            - option "- Telugu"
+                            - option "-- Core Java"
+                            - option "-- Selenium Java"
+                            - option "Selenium Practice"
+                            - option "- Broken Links"
+                            - option "-- Link1"
+                            - option "- CSS Selectors Practice"
+                            - option "- XPath Practice"
+                            - option "- Frames Practice"
+                            - option "- Waits Practice"
+                            - option "- Window Handles"
+                            - option "- Basic Controls"
+                            - option "- Dropdowns" [selected]
+                            - option "- Alerts"
+                            - option "- Calendars Practice"
+                            - option "Contact"
+                      - generic [ref=f5e46]:
+                        - generic [ref=f5e52]:
+                          - heading "HTML Dropdowns" [level=1] [ref=f5e55]
+                          - article [ref=f5e56]:
+                            - generic [ref=f5e58]:
+                              - separator [ref=f5e59]
+                              - generic [ref=f5e60]:
+                                - generic [ref=f5e61]:
+                                  - text: In HTML we have dropdown controls we use very often, There are two types of dropdown available.
+                                  - list [ref=f5e62]:
+                                    - listitem [ref=f5e63]: Single-Selection Dropdown
+                                    - listitem [ref=f5e64]: Muli-Selection Dropdown
+                                  - text: This page can be used for practicing the above controls using selenium.
+                                - separator [ref=f5e65]
+                                - generic [ref=f5e66]: "Course Name:"
+                                - combobox [ref=f5e67]:
+                                  - option "Select" [selected]
+                                  - option "Java"
+                                  - option "Dot Net"
+                                  - option "Python"
+                                  - option "Javascript"
+                                - generic [ref=f5e68]: "IDE Name:"
+                                - listbox [ref=f5e69]:
+                                  - option "Eclipse" [ref=f5e70]
+                                  - option "IntelliJ IDEA" [ref=f5e71]
+                                  - option "Visual Studio" [ref=f5e72]
+                                  - option "NetBeans" [ref=f5e73]
+                                - text: Here the Course Name dropdown is a single-selection dropdown and IDE Name dropdown is a multi-selection dropdown.
+                              - separator [ref=f5e74]
+                        - generic [ref=f5e76]:
+                          - generic [ref=f5e77]:
+                            - generic [ref=f5e78]:
+                              - heading "Support My Work" [level=2] [ref=f5e80]
+                              - link "Buy me a coffee" [ref=f5e83] [cursor=pointer]:
+                                - /url: https://buymeacoffee.com/yadagirireddy
+                                - img [ref=f5e84]
+                                - generic: Buy me a coffee
+                            - insertion [ref=f5e100]
+                            - generic [ref=f5e102]:
+                              - heading "Subscribe to YouTube channels" [level=2] [ref=f5e104]
+                              - generic [ref=f5e105]:
+                                - iframe [ref=f5e107]
+                                - iframe [ref=f5e109]
+                            - generic [ref=f5e110]:
+                              - heading "Telegram" [level=2] [ref=f5e112]
+                              - link "Join Telegram Channel" [ref=f5e114] [cursor=pointer]:
+                                - /url: https://xn--r1a.click/hyrtutorials
+                                - img [ref=f5e115]
+                                - text: Join Telegram Channel
+                            - heading "Facebook" [level=2] [ref=f5e120]
+                            - generic [ref=f5e124]:
+                              - heading "Twitter" [level=2] [ref=f5e126]
+                              - link "Follow @hyrtutorials" [ref=f5e128] [cursor=pointer]:
+                                - /url: https://twitter.com/hyrtutorials?ref_src=twsrc%5Etfw
+                          - generic [ref=f5e129]:
+                            - list [ref=f5e130]:
+                              - listitem [ref=f5e131]:
+                                - link "Popular" [ref=f5e132] [cursor=pointer]:
+                                  - /url: "#tabside1"
+                              - listitem [ref=f5e133]:
+                                - link "Recent" [ref=f5e134] [cursor=pointer]:
+                                  - /url: "#tabside2"
+                              - listitem [ref=f5e135]:
+                                - link "Comments" [ref=f5e136] [cursor=pointer]:
+                                  - /url: "#tabside3"
+                            - list [ref=f5e140]:
+                              - listitem [ref=f5e141]:
+                                - generic [ref=f5e142]:
+                                  - link "Auto+download+Driver+Executables+using+WebDriverManager" [ref=f5e144] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2020/04/auto-download-driver-executables-using.html
+                                    - img "Auto+download+Driver+Executables+using+WebDriverManager" [ref=f5e145]
+                                  - link "Auto download Driver Executables using WebDriverManager" [ref=f5e147] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2020/04/auto-download-driver-executables-using.html
+                              - listitem [ref=f5e148]:
+                                - generic [ref=f5e149]:
+                                  - link "Apache+maven" [ref=f5e151] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2019/09/maven-uninstallation-on-microsoft.html
+                                    - img "Apache+maven" [ref=f5e152]
+                                  - link "Maven uninstallation on Microsoft Windows" [ref=f5e154] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2019/09/maven-uninstallation-on-microsoft.html
+                              - listitem [ref=f5e155]:
+                                - generic [ref=f5e156]:
+                                  - link "Arrays%20(Single-dimensional)%20in%20Java" [ref=f5e158] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                                    - img "Arrays%20(Single-dimensional)%20in%20Java" [ref=f5e159]
+                                  - link "Arrays in Java" [ref=f5e161] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                              - listitem [ref=f5e162]:
+                                - generic [ref=f5e163]:
+                                  - link "31" [ref=f5e165] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                                    - img "31" [ref=f5e166]
+                                  - link "Write a java program to print the English Alphabet in Upper case and Lower case" [ref=f5e168] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                              - listitem [ref=f5e169]:
+                                - generic [ref=f5e170]:
+                                  - link "30" [ref=f5e172] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                                    - img "30" [ref=f5e173]
+                                  - link "Write a java program to print the factors of a given number" [ref=f5e175] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                            - text:     
+                          - generic [ref=f5e176]:
+                            - generic [ref=f5e177]:
+                              - heading "Archive" [level=2] [ref=f5e179]
+                              - combobox [ref=f5e183]:
+                                - option "Archive" [selected]
+                                - option "April (4)"
+                                - option "March (10)"
+                                - option "February (10)"
+                                - option "January (13)"
+                                - option "December (5)"
+                                - option "October (5)"
+                                - option "September (2)"
+                                - option "June (21)"
+                                - option "May (10)"
+                                - option "April (1)"
+                                - option "March (25)"
+                                - option "February (3)"
+                                - option "January (1)"
+                                - option "July (6)"
+                                - option "June (10)"
+                                - option "May (5)"
+                                - option "April (7)"
+                                - option "March (2)"
+                                - option "December (1)"
+                                - option "November (3)"
+                                - option "October (8)"
+                                - option "September (4)"
+                                - option "August (2)"
+                                - option "July (2)"
+                                - option "May (7)"
+                                - option "April (4)"
+                                - option "March (2)"
+                                - option "January (1)"
+                                - option "November (1)"
+                                - option "October (4)"
+                                - option "September (5)"
+                                - option "July (13)"
+                                - option "June (13)"
+                                - option "April (8)"
+                                - option "March (10)"
+                                - option "February (16)"
+                                - option "January (1)"
+                                - option "September (1)"
+                                - option "August (5)"
+                            - generic [ref=f5e184]:
+                              - heading "Tags" [level=2] [ref=f5e186]
+                              - generic [ref=f5e187]:
+                                - link ".NET" [ref=f5e189] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/.NET?&max-results=6
+                                - link "Apache POI" [ref=f5e191] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Apache%20POI?&max-results=6
+                                - link "AutomationTesting" [ref=f5e193] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/AutomationTesting?&max-results=6
+                                - link "Eclipse" [ref=f5e195] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Eclipse?&max-results=6
+                                - link "Java" [ref=f5e197] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Java?&max-results=6
+                                - link "Maven" [ref=f5e199] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Maven?&max-results=6
+                                - link "Selenium" [ref=f5e201] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Selenium?&max-results=6
+                                - link "Shorts" [ref=f5e203] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Shorts?&max-results=6
+                                - link "SQL" [ref=f5e205] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/SQL?&max-results=6
+                                - link "TechNews" [ref=f5e207] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/TechNews?&max-results=6
+                                - link "Testing" [ref=f5e209] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Testing?&max-results=6
+                                - link "TestNG" [ref=f5e211] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/TestNG?&max-results=6
+                                - link "Tutorials" [ref=f5e213] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Tutorials?&max-results=6
+                                - link "Web Automation" [ref=f5e215] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Web%20Automation?&max-results=6
+                                - link "Windows Automation" [ref=f5e217] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Windows%20Automation?&max-results=6
+                      - insertion [ref=f5e219]
+                      - generic [ref=f5e222]:
+                        - generic [ref=f5e225]:
+                          - heading "Recent Tutorials" [level=2] [ref=f5e227]
+                          - generic [ref=f5e229]:
+                            - generic [ref=f5e230]:
+                              - link [ref=f5e231] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                              - generic [ref=f5e233]:
+                                - heading "Arrays in Java" [level=3] [ref=f5e234]:
+                                  - link "Arrays in Java" [ref=f5e235] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                                - text: Yada Giri ReddyApr 16, 2023
+                            - generic [ref=f5e236]:
+                              - link [ref=f5e237] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                              - generic [ref=f5e239]:
+                                - heading "Write a java program to print the English Alphabet in Upper case and Lower case" [level=3] [ref=f5e240]:
+                                  - link "Write a java program to print the English Alphabet in Upper case and Lower case" [ref=f5e241] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                                - text: Yada Giri ReddyApr 08, 2023
+                            - generic [ref=f5e242]:
+                              - link [ref=f5e243] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                              - generic [ref=f5e245]:
+                                - heading "Write a java program to print the factors of a given number" [level=3] [ref=f5e246]:
+                                  - link "Write a java program to print the factors of a given number" [ref=f5e247] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                                - text: Yada Giri ReddyApr 05, 2023
+                            - generic [ref=f5e248]:
+                              - link [ref=f5e249] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/factorial-of-a-given number.html
+                              - generic [ref=f5e251]:
+                                - heading "Write a java program to print the factorial of a given number" [level=3] [ref=f5e252]:
+                                  - link "Write a java program to print the factorial of a given number" [ref=f5e253] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factorial-of-a-given number.html
+                                - text: Yada Giri ReddyApr 02, 2023
+                            - generic [ref=f5e254]:
+                              - link [ref=f5e255] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/03/sumof-the-even-numbers-ranging-from-8-to-250-using-for-loop.html
+                              - generic [ref=f5e257]:
+                                - heading "Write a java program to print the sum of the even numbers ranging from 8 to 250 using for loop" [level=3] [ref=f5e258]:
+                                  - link "Write a java program to print the sum of the even numbers ranging from 8 to 250 using for loop" [ref=f5e259] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/03/sumof-the-even-numbers-ranging-from-8-to-250-using-for-loop.html
+                                - text: Yada Giri ReddyMar 30, 2023
+                        - generic [ref=f5e261]:
+                          - generic [ref=f5e262]:
+                            - heading "Total Pageviews" [level=2] [ref=f5e264]
+                            - generic [ref=f5e267]:
+                              - strong [ref=f5e269]: "1"
+                              - strong [ref=f5e272]: "5"
+                              - strong [ref=f5e275]: "1"
+                              - strong [ref=f5e278]: "1"
+                              - strong [ref=f5e281]: "8"
+                              - strong [ref=f5e284]: "3"
+                              - strong [ref=f5e287]: "5"
+                              - strong [ref=f5e290]: "5"
+                          - generic [ref=f5e292]:
+                            - heading "Tech News" [level=2] [ref=f5e294]
+                            - list [ref=f5e296]:
+                              - listitem [ref=f5e297]:
+                                - link "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)" [ref=f5e299] [cursor=pointer]:
+                                  - /url: https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html
+                                - text: "- 12/4/2025"
+                              - listitem [ref=f5e300]:
+                                - 'link "What is Blockchain: Everything You Need to Know (2025)" [ref=f5e302] [cursor=pointer]':
+                                  - /url: https://techncruncher.blogspot.com/2025/11/what-is-blockchain-everything-you-need.html
+                                - text: "- 11/24/2025"
+                              - listitem [ref=f5e303]:
+                                - link "Top 10 AI Tools That Will Transform Your Content Creation in 2025" [ref=f5e305] [cursor=pointer]:
+                                  - /url: https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html
+                                - text: "- 1/2/2025"
+                              - listitem [ref=f5e306]:
+                                - 'link "LimeWire AI Studio Review 2023: Details, Pricing & Features" [ref=f5e308] [cursor=pointer]':
+                                  - /url: https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html
+                                - text: "- 12/12/2023"
+                              - listitem [ref=f5e309]:
+                                - link "Top 10 AI Tools in 2023 That Will Make Your Life Easier" [ref=f5e311] [cursor=pointer]:
+                                  - /url: https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html
+                                - text: "- 1/26/2023"
+                        - generic [ref=f5e313]:
+                          - generic [ref=f5e314]:
+                            - heading "Connect With us" [level=2] [ref=f5e316]
+                            - list [ref=f5e318]:
+                              - listitem [ref=f5e319]:
+                                - link "" [ref=f5e320] [cursor=pointer]:
+                                  - /url: https://facebook.com/HYRTutorials
+                                  - generic [ref=f5e321]: 
+                              - listitem [ref=f5e322]:
+                                - link "" [ref=f5e323] [cursor=pointer]:
+                                  - /url: https://github.com/YadaGiriReddy/HYR-Tutorials
+                                  - generic [ref=f5e324]: 
+                              - listitem [ref=f5e325]:
+                                - link "" [ref=f5e326] [cursor=pointer]:
+                                  - /url: https://www.instagram.com/hyrtutorials
+                                  - generic [ref=f5e327]: 
+                              - listitem [ref=f5e328]:
+                                - link "" [ref=f5e329] [cursor=pointer]:
+                                  - /url: https://linkedin.com/company/hyrtutorials
+                                  - generic [ref=f5e330]: 
+                              - listitem [ref=f5e331]:
+                                - link "" [ref=f5e332] [cursor=pointer]:
+                                  - /url: https://t.me/hyrtutorials
+                                  - generic [ref=f5e333]: 
+                              - listitem [ref=f5e334]:
+                                - link "" [ref=f5e335] [cursor=pointer]:
+                                  - /url: https://youtube.com/hyrtutorials
+                                  - generic [ref=f5e336]: 
+                          - insertion [ref=f5e338]
+                          - generic [ref=f5e340]:
+                            - heading "Categories" [level=2] [ref=f5e342]
+                            - generic [ref=f5e343]:
+                              - link "Tutorials" [ref=f5e345] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Tutorials?&max-results=6
+                              - link "Java" [ref=f5e347] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Java?&max-results=6
+                              - link "Testing" [ref=f5e349] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Testing?&max-results=6
+                              - link "AutomationTesting" [ref=f5e351] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/AutomationTesting?&max-results=6
+                              - link "Web Automation" [ref=f5e353] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Web%20Automation?&max-results=6
+                              - link "TechNews" [ref=f5e355] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/TechNews?&max-results=6
+                              - link "Selenium" [ref=f5e357] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Selenium?&max-results=6
+                              - link "Shorts" [ref=f5e359] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Shorts?&max-results=6
+                              - link "TestNG" [ref=f5e361] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/TestNG?&max-results=6
+                              - link "SQL" [ref=f5e363] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/SQL?&max-results=6
+                              - link "Eclipse" [ref=f5e365] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Eclipse?&max-results=6
+                              - link "Maven" [ref=f5e367] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Maven?&max-results=6
+                              - link "Apache POI" [ref=f5e369] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Apache%20POI?&max-results=6
+                              - link ".NET" [ref=f5e371] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/.NET?&max-results=6
+                              - link "Windows Automation" [ref=f5e373] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Windows%20Automation?&max-results=6
+                      - generic [ref=f5e375]:
+                        - generic [ref=f5e376]:
+                          - text: Copyrights @ H Y R Tutorials - Designed by
+                          - link "Yada Giri Reddy" [ref=f5e377] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/in/hyadagirireddy/
+                        - generic [ref=f5e378]:
+                          - text: Crafted with  by
+                          - link "TemplatesYard":
+                            - /url: http://www.templatesyard.com/
+                          - text: "| Distributed by"
+                          - link "Blogger Themes" [ref=f5e379] [cursor=pointer]:
+                            - /url: http://www.mybloggerthemes.com/
+                      - text: 
+                    - insertion [ref=f5e381]
+                    - iframe [ref=f5e383]
+              - generic [ref=e124]:
+                - heading "Frame2:" [level=3] [ref=e125]
+                - iframe [ref=e126]: <p>Your browser does not support iframes.</p>:
+                  - generic [active] [ref=f6e1]:
+                    - generic [ref=f6e2]:
+                      - generic [ref=f6e4]:
+                        - generic [ref=f6e5]:
+                          - generic:
+                            - generic:
+                              - list:
+                                - listitem [ref=f6e6]:
+                                  - link "" [ref=f6e7] [cursor=pointer]:
+                                    - /url: https://www.facebook.com/HYRTutorials/
+                                - listitem [ref=f6e8]:
+                                  - link "" [ref=f6e9] [cursor=pointer]:
+                                    - /url: https://twitter.com/hyrtutorials
+                                - listitem [ref=f6e10]:
+                                  - link "" [ref=f6e11] [cursor=pointer]:
+                                    - /url: https://github.com/YadaGiriReddy/
+                                - listitem [ref=f6e12]:
+                                  - link "" [ref=f6e13] [cursor=pointer]:
+                                    - /url: https://www.instagram.com/hyrtutorials/
+                                - listitem [ref=f6e14]:
+                                  - link "" [ref=f6e15] [cursor=pointer]:
+                                    - /url: https://www.linkedin.com/company/hyrtutorials/
+                                - listitem [ref=f6e16]:
+                                  - link "" [ref=f6e17] [cursor=pointer]:
+                                    - /url: https://www.youtube.com/hyrtutorials
+                        - generic [ref=f6e22]:
+                          - text: 
+                          - combobox [ref=f6e23]:
+                            - option "Menu" [selected]
+                            - option
+                            - option "Home"
+                            - option "Contact"
+                      - generic [ref=f6e25]:
+                        - link "HYR" [ref=f6e30] [cursor=pointer]:
+                          - /url: https://www.hyrtutorials.com/
+                          - img "HYR" [ref=f6e31]
+                        - insertion [ref=f6e36]
+                      - generic [ref=f6e39]:
+                        - listitem [ref=f6e40]:
+                          - link " Home" [ref=f6e41] [cursor=pointer]:
+                            - /url: https://www.hyrtutorials.com/
+                            - generic [ref=f6e42]: 
+                            - text: Home
+                        - generic [ref=f6e44]:
+                          - text:   
+                          - combobox [ref=f6e45]:
+                            - option "Menu"
+                            - option "Tech News"
+                            - option "Tutorials"
+                            - option "- Dot Net"
+                            - option "- SQL"
+                            - option "- Java"
+                            - option "- Testing"
+                            - option "-- Selenium"
+                            - option "-- Automation Testing"
+                            - option "-- Other"
+                            - option "YouTube Courses"
+                            - option "- English"
+                            - option "-- Apache POI"
+                            - option "-- Apache PDFBox"
+                            - option "-- Core Java"
+                            - option "-- CSS Selectors"
+                            - option "-- Extent Reports"
+                            - option "-- JavaScriptExecutor"
+                            - option "-- TestNG"
+                            - option "-- XPath"
+                            - option "- Telugu"
+                            - option "-- Core Java"
+                            - option "-- Selenium Java"
+                            - option "Selenium Practice"
+                            - option "- Broken Links"
+                            - option "-- Link1"
+                            - option "- CSS Selectors Practice"
+                            - option "- XPath Practice"
+                            - option "- Frames Practice"
+                            - option "- Waits Practice"
+                            - option "- Window Handles"
+                            - option "- Basic Controls" [selected]
+                            - option "- Dropdowns"
+                            - option "- Alerts"
+                            - option "- Calendars Practice"
+                            - option "Contact"
+                      - generic [ref=f6e46]:
+                        - generic [ref=f6e52]:
+                          - heading "Basic Controls" [level=1] [ref=f6e55]
+                          - article [ref=f6e56]:
+                            - generic [ref=f6e58]:
+                              - separator [ref=f6e59]
+                              - generic [ref=f6e60]:
+                                - heading "Basic Controls in HTML" [level=1] [ref=f6e61]
+                                - generic [ref=f6e62]: "In HTML we have some basic controls we use often, those are:"
+                                - list [ref=f6e64]:
+                                  - listitem [ref=f6e65]: Textbox
+                                  - listitem [ref=f6e66]: Radiobutton
+                                  - listitem [ref=f6e67]: Checkbox
+                                  - listitem [ref=f6e68]: Link
+                                  - listitem [ref=f6e69]: Button
+                                  - listitem [ref=f6e70]: Label
+                                - text: This page can be used for practicing the above controls using selenium
+                                - separator [ref=f6e71]
+                                - generic [ref=f6e72]: First Name
+                                - textbox "Enter First Name" [ref=f6e73]
+                                - generic [ref=f6e74]: Last Name
+                                - textbox "Enter Last Name" [ref=f6e75]
+                                - generic [ref=f6e76]: Gender
+                                - radio [checked] [ref=f6e77]
+                                - text: Male
+                                - radio [ref=f6e78]
+                                - text: Female
+                                - generic [ref=f6e79]: Languages known
+                                - checkbox [ref=f6e80]
+                                - text: English
+                                - checkbox [ref=f6e81]
+                                - text: Hindi
+                                - checkbox [ref=f6e82]
+                                - text: Chinese
+                                - checkbox [ref=f6e83]
+                                - text: Spanish
+                                - checkbox [ref=f6e84]
+                                - text: Latin
+                                - checkbox [ref=f6e85]
+                                - text: French
+                                - generic [ref=f6e86]: Email
+                                - textbox "Enter Email" [ref=f6e87]
+                                - generic [ref=f6e88]: Password
+                                - textbox "Enter Password" [ref=f6e89]
+                                - separator [ref=f6e90]
+                                - generic [ref=f6e91]:
+                                  - button "Register" [ref=f6e92]
+                                  - button "Clear" [ref=f6e93]
+                                  - link "Click here to navigate to the home page" [ref=f6e94] [cursor=pointer]:
+                                    - /url: https://hyrtutorials.blogspot.com/
+                        - generic [ref=f6e96]:
+                          - generic [ref=f6e97]:
+                            - generic [ref=f6e98]:
+                              - heading "Support My Work" [level=2] [ref=f6e100]
+                              - link "Buy me a coffee" [ref=f6e103] [cursor=pointer]:
+                                - /url: https://buymeacoffee.com/yadagirireddy
+                                - img [ref=f6e104]
+                                - generic: Buy me a coffee
+                            - generic [ref=f6e119]:
+                              - heading "Subscribe to YouTube channels" [level=2] [ref=f6e121]
+                              - generic [ref=f6e122]:
+                                - iframe [ref=f6e124]
+                                - iframe [ref=f6e126]
+                            - generic [ref=f6e127]:
+                              - heading "Telegram" [level=2] [ref=f6e129]
+                              - link "Join Telegram Channel" [ref=f6e131] [cursor=pointer]:
+                                - /url: https://xn--r1a.click/hyrtutorials
+                                - img [ref=f6e132]
+                                - text: Join Telegram Channel
+                            - heading "Facebook" [level=2] [ref=f6e137]
+                            - heading "Twitter" [level=2] [ref=f6e145]
+                          - generic [ref=f6e146]:
+                            - list [ref=f6e147]:
+                              - listitem [ref=f6e148]:
+                                - link "Popular" [ref=f6e149] [cursor=pointer]:
+                                  - /url: "#tabside1"
+                              - listitem [ref=f6e150]:
+                                - link "Recent" [ref=f6e151] [cursor=pointer]:
+                                  - /url: "#tabside2"
+                              - listitem [ref=f6e152]:
+                                - link "Comments" [ref=f6e153] [cursor=pointer]:
+                                  - /url: "#tabside3"
+                            - list [ref=f6e157]:
+                              - listitem [ref=f6e158]:
+                                - generic [ref=f6e159]:
+                                  - link "Auto+download+Driver+Executables+using+WebDriverManager" [ref=f6e161] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2020/04/auto-download-driver-executables-using.html
+                                    - img "Auto+download+Driver+Executables+using+WebDriverManager" [ref=f6e162]
+                                  - link "Auto download Driver Executables using WebDriverManager" [ref=f6e164] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2020/04/auto-download-driver-executables-using.html
+                              - listitem [ref=f6e165]:
+                                - generic [ref=f6e166]:
+                                  - link "Apache+maven" [ref=f6e168] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2019/09/maven-uninstallation-on-microsoft.html
+                                    - img "Apache+maven" [ref=f6e169]
+                                  - link "Maven uninstallation on Microsoft Windows" [ref=f6e171] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2019/09/maven-uninstallation-on-microsoft.html
+                              - listitem [ref=f6e172]:
+                                - generic [ref=f6e173]:
+                                  - link "Arrays%20(Single-dimensional)%20in%20Java" [ref=f6e175] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                                    - img "Arrays%20(Single-dimensional)%20in%20Java" [ref=f6e176]
+                                  - link "Arrays in Java" [ref=f6e178] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                              - listitem [ref=f6e179]:
+                                - generic [ref=f6e180]:
+                                  - link "31" [ref=f6e182] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                                    - img "31" [ref=f6e183]
+                                  - link "Write a java program to print the English Alphabet in Upper case and Lower case" [ref=f6e185] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                              - listitem [ref=f6e186]:
+                                - generic [ref=f6e187]:
+                                  - link "30" [ref=f6e189] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                                    - img "30" [ref=f6e190]
+                                  - link "Write a java program to print the factors of a given number" [ref=f6e192] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                            - text:     
+                          - generic [ref=f6e193]:
+                            - generic [ref=f6e194]:
+                              - heading "Archive" [level=2] [ref=f6e196]
+                              - combobox [ref=f6e200]:
+                                - option "Archive" [selected]
+                                - option "April (4)"
+                                - option "March (10)"
+                                - option "February (10)"
+                                - option "January (13)"
+                                - option "December (5)"
+                                - option "October (5)"
+                                - option "September (2)"
+                                - option "June (21)"
+                                - option "May (10)"
+                                - option "April (1)"
+                                - option "March (25)"
+                                - option "February (3)"
+                                - option "January (1)"
+                                - option "July (6)"
+                                - option "June (10)"
+                                - option "May (5)"
+                                - option "April (7)"
+                                - option "March (2)"
+                                - option "December (1)"
+                                - option "November (3)"
+                                - option "October (8)"
+                                - option "September (4)"
+                                - option "August (2)"
+                                - option "July (2)"
+                                - option "May (7)"
+                                - option "April (4)"
+                                - option "March (2)"
+                                - option "January (1)"
+                                - option "November (1)"
+                                - option "October (4)"
+                                - option "September (5)"
+                                - option "July (13)"
+                                - option "June (13)"
+                                - option "April (8)"
+                                - option "March (10)"
+                                - option "February (16)"
+                                - option "January (1)"
+                                - option "September (1)"
+                                - option "August (5)"
+                            - generic [ref=f6e201]:
+                              - heading "Tags" [level=2] [ref=f6e203]
+                              - generic [ref=f6e204]:
+                                - link ".NET" [ref=f6e206] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/.NET?&max-results=6
+                                - link "Apache POI" [ref=f6e208] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Apache%20POI?&max-results=6
+                                - link "AutomationTesting" [ref=f6e210] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/AutomationTesting?&max-results=6
+                                - link "Eclipse" [ref=f6e212] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Eclipse?&max-results=6
+                                - link "Java" [ref=f6e214] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Java?&max-results=6
+                                - link "Maven" [ref=f6e216] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Maven?&max-results=6
+                                - link "Selenium" [ref=f6e218] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Selenium?&max-results=6
+                                - link "Shorts" [ref=f6e220] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Shorts?&max-results=6
+                                - link "SQL" [ref=f6e222] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/SQL?&max-results=6
+                                - link "TechNews" [ref=f6e224] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/TechNews?&max-results=6
+                                - link "Testing" [ref=f6e226] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Testing?&max-results=6
+                                - link "TestNG" [ref=f6e228] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/TestNG?&max-results=6
+                                - link "Tutorials" [ref=f6e230] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Tutorials?&max-results=6
+                                - link "Web Automation" [ref=f6e232] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Web%20Automation?&max-results=6
+                                - link "Windows Automation" [ref=f6e234] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Windows%20Automation?&max-results=6
+                      - generic [ref=f6e236]:
+                        - generic [ref=f6e239]:
+                          - heading "Recent Tutorials" [level=2] [ref=f6e241]
+                          - generic [ref=f6e243]:
+                            - generic [ref=f6e244]:
+                              - link [ref=f6e245] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                              - generic [ref=f6e247]:
+                                - heading "Arrays in Java" [level=3] [ref=f6e248]:
+                                  - link "Arrays in Java" [ref=f6e249] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                                - text: Yada Giri ReddyApr 16, 2023
+                            - generic [ref=f6e250]:
+                              - link [ref=f6e251] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                              - generic [ref=f6e253]:
+                                - heading "Write a java program to print the English Alphabet in Upper case and Lower case" [level=3] [ref=f6e254]:
+                                  - link "Write a java program to print the English Alphabet in Upper case and Lower case" [ref=f6e255] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                                - text: Yada Giri ReddyApr 08, 2023
+                            - generic [ref=f6e256]:
+                              - link [ref=f6e257] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                              - generic [ref=f6e259]:
+                                - heading "Write a java program to print the factors of a given number" [level=3] [ref=f6e260]:
+                                  - link "Write a java program to print the factors of a given number" [ref=f6e261] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                                - text: Yada Giri ReddyApr 05, 2023
+                            - generic [ref=f6e262]:
+                              - link [ref=f6e263] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/factorial-of-a-given number.html
+                              - generic [ref=f6e265]:
+                                - heading "Write a java program to print the factorial of a given number" [level=3] [ref=f6e266]:
+                                  - link "Write a java program to print the factorial of a given number" [ref=f6e267] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factorial-of-a-given number.html
+                                - text: Yada Giri ReddyApr 02, 2023
+                            - generic [ref=f6e268]:
+                              - link [ref=f6e269] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/03/sumof-the-even-numbers-ranging-from-8-to-250-using-for-loop.html
+                              - generic [ref=f6e271]:
+                                - heading "Write a java program to print the sum of the even numbers ranging from 8 to 250 using for loop" [level=3] [ref=f6e272]:
+                                  - link "Write a java program to print the sum of the even numbers ranging from 8 to 250 using for loop" [ref=f6e273] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/03/sumof-the-even-numbers-ranging-from-8-to-250-using-for-loop.html
+                                - text: Yada Giri ReddyMar 30, 2023
+                        - generic [ref=f6e275]:
+                          - generic [ref=f6e276]:
+                            - heading "Total Pageviews" [level=2] [ref=f6e278]
+                            - generic [ref=f6e281]:
+                              - strong [ref=f6e283]: "1"
+                              - strong [ref=f6e286]: "5"
+                              - strong [ref=f6e289]: "1"
+                              - strong [ref=f6e292]: "1"
+                              - strong [ref=f6e295]: "8"
+                              - strong [ref=f6e298]: "3"
+                              - strong [ref=f6e301]: "5"
+                              - strong [ref=f6e304]: "6"
+                          - generic [ref=f6e306]:
+                            - heading [level=2] [ref=f6e308]
+                            - list [ref=f6e310]:
+                              - listitem [ref=f6e311]:
+                                - link "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)" [ref=f6e313] [cursor=pointer]:
+                                  - /url: https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html
+                                - text: "- 12/4/2025"
+                              - listitem [ref=f6e314]:
+                                - 'link "What is Blockchain: Everything You Need to Know (2025)" [ref=f6e316] [cursor=pointer]':
+                                  - /url: https://techncruncher.blogspot.com/2025/11/what-is-blockchain-everything-you-need.html
+                                - text: "- 11/24/2025"
+                              - listitem [ref=f6e317]:
+                                - link "Top 10 AI Tools That Will Transform Your Content Creation in 2025" [ref=f6e319] [cursor=pointer]:
+                                  - /url: https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html
+                                - text: "- 1/2/2025"
+                              - listitem [ref=f6e320]:
+                                - 'link "LimeWire AI Studio Review 2023: Details, Pricing & Features" [ref=f6e322] [cursor=pointer]':
+                                  - /url: https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html
+                                - text: "- 12/12/2023"
+                              - listitem [ref=f6e323]:
+                                - link "Top 10 AI Tools in 2023 That Will Make Your Life Easier" [ref=f6e325] [cursor=pointer]:
+                                  - /url: https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html
+                                - text: "- 1/26/2023"
+                        - generic [ref=f6e327]:
+                          - generic [ref=f6e328]:
+                            - heading "Connect With us" [level=2] [ref=f6e330]
+                            - list [ref=f6e332]:
+                              - listitem [ref=f6e333]:
+                                - link "" [ref=f6e334] [cursor=pointer]:
+                                  - /url: https://facebook.com/HYRTutorials
+                                  - generic [ref=f6e335]: 
+                              - listitem [ref=f6e336]:
+                                - link "" [ref=f6e337] [cursor=pointer]:
+                                  - /url: https://github.com/YadaGiriReddy/HYR-Tutorials
+                                  - generic [ref=f6e338]: 
+                              - listitem [ref=f6e339]:
+                                - link "" [ref=f6e340] [cursor=pointer]:
+                                  - /url: https://www.instagram.com/hyrtutorials
+                                  - generic [ref=f6e341]: 
+                              - listitem [ref=f6e342]:
+                                - link "" [ref=f6e343] [cursor=pointer]:
+                                  - /url: https://linkedin.com/company/hyrtutorials
+                                  - generic [ref=f6e344]: 
+                              - listitem [ref=f6e345]:
+                                - link "" [ref=f6e346] [cursor=pointer]:
+                                  - /url: https://t.me/hyrtutorials
+                                  - generic [ref=f6e347]: 
+                              - listitem [ref=f6e348]:
+                                - link "" [ref=f6e349] [cursor=pointer]:
+                                  - /url: https://youtube.com/hyrtutorials
+                                  - generic [ref=f6e350]: 
+                          - generic [ref=f6e351]:
+                            - heading "Categories" [level=2] [ref=f6e353]
+                            - generic [ref=f6e354]:
+                              - link "Tutorials" [ref=f6e356] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Tutorials?&max-results=6
+                              - link "Java" [ref=f6e358] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Java?&max-results=6
+                              - link "Testing" [ref=f6e360] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Testing?&max-results=6
+                              - link "AutomationTesting" [ref=f6e362] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/AutomationTesting?&max-results=6
+                              - link "Web Automation" [ref=f6e364] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Web%20Automation?&max-results=6
+                              - link "TechNews" [ref=f6e366] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/TechNews?&max-results=6
+                              - link "Selenium" [ref=f6e368] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Selenium?&max-results=6
+                              - link "Shorts" [ref=f6e370] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Shorts?&max-results=6
+                              - link "TestNG" [ref=f6e372] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/TestNG?&max-results=6
+                              - link "SQL" [ref=f6e374] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/SQL?&max-results=6
+                              - link "Eclipse" [ref=f6e376] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Eclipse?&max-results=6
+                              - link "Maven" [ref=f6e378] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Maven?&max-results=6
+                              - link "Apache POI" [ref=f6e380] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Apache%20POI?&max-results=6
+                              - link ".NET" [ref=f6e382] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/.NET?&max-results=6
+                              - link "Windows Automation" [ref=f6e384] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Windows%20Automation?&max-results=6
+                      - generic [ref=f6e386]:
+                        - generic [ref=f6e387]:
+                          - text: Copyrights @ H Y R Tutorials - Designed by
+                          - link "Yada Giri Reddy" [ref=f6e388] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/in/hyadagirireddy/
+                        - generic [ref=f6e389]:
+                          - text: Crafted with  by
+                          - link "TemplatesYard" [ref=f6e390] [cursor=pointer]:
+                            - /url: http://www.templatesyard.com/
+                          - text: "| Distributed by"
+                          - link "Blogger Themes" [ref=f6e391] [cursor=pointer]:
+                            - /url: http://www.mybloggerthemes.com/
+                      - text: 
+                    - iframe [ref=f6e392]
+              - generic [ref=e127]:
+                - heading "Frame3:" [level=3] [ref=e128]
+                - iframe [ref=e129]: <p>Your browser does not support iframes.</p>:
+                  - generic [active] [ref=f7e1]:
+                    - generic [ref=f7e2]:
+                      - generic [ref=f7e4]:
+                        - generic [ref=f7e5]:
+                          - generic:
+                            - generic:
+                              - list:
+                                - listitem [ref=f7e6]:
+                                  - link "" [ref=f7e7] [cursor=pointer]:
+                                    - /url: https://www.facebook.com/HYRTutorials/
+                                - listitem [ref=f7e8]:
+                                  - link "" [ref=f7e9] [cursor=pointer]:
+                                    - /url: https://twitter.com/hyrtutorials
+                                - listitem [ref=f7e10]:
+                                  - link "" [ref=f7e11] [cursor=pointer]:
+                                    - /url: https://github.com/YadaGiriReddy/
+                                - listitem [ref=f7e12]:
+                                  - link "" [ref=f7e13] [cursor=pointer]:
+                                    - /url: https://www.instagram.com/hyrtutorials/
+                                - listitem [ref=f7e14]:
+                                  - link "" [ref=f7e15] [cursor=pointer]:
+                                    - /url: https://www.linkedin.com/company/hyrtutorials/
+                                - listitem [ref=f7e16]:
+                                  - link "" [ref=f7e17] [cursor=pointer]:
+                                    - /url: https://www.youtube.com/hyrtutorials
+                        - generic [ref=f7e22]:
+                          - text: 
+                          - combobox [ref=f7e23]:
+                            - option "Menu" [selected]
+                            - option
+                            - option "Home"
+                            - option "Contact"
+                      - generic [ref=f7e25]:
+                        - link "HYR" [ref=f7e30] [cursor=pointer]:
+                          - /url: https://www.hyrtutorials.com/
+                          - img "HYR" [ref=f7e31]
+                        - insertion [ref=f7e36]
+                      - generic [ref=f7e39]:
+                        - listitem [ref=f7e40]:
+                          - link " Home" [ref=f7e41] [cursor=pointer]:
+                            - /url: https://www.hyrtutorials.com/
+                            - generic [ref=f7e42]: 
+                            - text: Home
+                        - generic [ref=f7e44]:
+                          - text:   
+                          - combobox [ref=f7e45]:
+                            - option "Menu"
+                            - option "Tech News"
+                            - option "Tutorials"
+                            - option "- Dot Net"
+                            - option "- SQL"
+                            - option "- Java"
+                            - option "- Testing"
+                            - option "-- Selenium"
+                            - option "-- Automation Testing"
+                            - option "-- Other"
+                            - option "YouTube Courses"
+                            - option "- English"
+                            - option "-- Apache POI"
+                            - option "-- Apache PDFBox"
+                            - option "-- Core Java"
+                            - option "-- CSS Selectors"
+                            - option "-- Extent Reports"
+                            - option "-- JavaScriptExecutor"
+                            - option "-- TestNG"
+                            - option "-- XPath"
+                            - option "- Telugu"
+                            - option "-- Core Java"
+                            - option "-- Selenium Java"
+                            - option "Selenium Practice"
+                            - option "- Broken Links"
+                            - option "-- Link1"
+                            - option "- CSS Selectors Practice"
+                            - option "- XPath Practice"
+                            - option "- Frames Practice" [selected]
+                            - option "- Waits Practice"
+                            - option "- Window Handles"
+                            - option "- Basic Controls"
+                            - option "- Dropdowns"
+                            - option "- Alerts"
+                            - option "- Calendars Practice"
+                            - option "Contact"
+                      - generic [ref=f7e46]:
+                        - generic [ref=f7e52]:
+                          - heading "Frames Practice" [level=1] [ref=f7e55]
+                          - article [ref=f7e56]:
+                            - generic [ref=f7e57]:
+                              - generic [ref=f7e58]: "This page is used for practicing iframes in web automation. We have three types of frames in web applications, those are:"
+                              - list [ref=f7e60]:
+                                - listitem [ref=f7e61]:
+                                  - text: frame - The
+                                  - generic [ref=f7e62]: <frame>
+                                  - text: tag was used in HTML 4 to define one particular window (frame) within a
+                                  - generic [ref=f7e63]: <frameset>
+                                  - text: .
+                                - listitem [ref=f7e64]:
+                                  - text: frameset - The
+                                  - generic [ref=f7e65]: <frameset>
+                                  - text: tag was used in HTML 4 to define a frameset.
+                                - listitem [ref=f7e66]:
+                                  - text: iframe - The
+                                  - generic [ref=f7e67]: <iframe>
+                                  - text: tag specifies an inline frame. An inline frame is used to embed another document within the current HTML document.
+                              - generic [ref=f7e68]: Out of these, frame and frameset were no longer being supported in HTML 5. Below we have three frames to practice.
+                              - generic [ref=f7e69]:
+                                - generic [ref=f7e70]:
+                                  - paragraph [ref=f7e71]
+                                  - paragraph [ref=f7e72]: This textbox is used for entering the text after switching back from frames.
+                                  - textbox [ref=f7e73]
+                                - generic [ref=f7e74]:
+                                  - heading "Frame1:" [level=3] [ref=f7e75]
+                                  - iframe [ref=f7e76]: <p>Your browser does not support iframes.</p>
+                                - generic [ref=f7e77]:
+                                  - heading "Frame2:" [level=3] [ref=f7e78]
+                                  - iframe [ref=f7e79]: <p>Your browser does not support iframes.</p>
+                                - generic [ref=f7e80]:
+                                  - heading "Frame3:" [level=3] [ref=f7e81]
+                                  - iframe [ref=f7e82]: <p>Your browser does not support iframes.</p>
+                        - generic [ref=f7e84]:
+                          - generic [ref=f7e85]:
+                            - generic [ref=f7e86]:
+                              - heading "Support My Work" [level=2] [ref=f7e88]
+                              - link "Buy me a coffee" [ref=f7e91] [cursor=pointer]:
+                                - /url: https://buymeacoffee.com/yadagirireddy
+                                - img [ref=f7e92]
+                                - generic: Buy me a coffee
+                            - generic [ref=f7e107]:
+                              - heading "Subscribe to YouTube channels" [level=2] [ref=f7e109]
+                              - generic [ref=f7e110]:
+                                - iframe [ref=f7e112]
+                                - iframe [ref=f7e114]
+                            - generic [ref=f7e115]:
+                              - heading "Telegram" [level=2] [ref=f7e117]
+                              - link "Join Telegram Channel" [ref=f7e119] [cursor=pointer]:
+                                - /url: https://xn--r1a.click/hyrtutorials
+                                - img [ref=f7e120]
+                                - text: Join Telegram Channel
+                            - heading "Facebook" [level=2] [ref=f7e125]
+                            - heading "Twitter" [level=2] [ref=f7e131]
+                          - generic [ref=f7e132]:
+                            - list [ref=f7e133]:
+                              - listitem [ref=f7e134]:
+                                - link "Popular" [ref=f7e135] [cursor=pointer]:
+                                  - /url: "#tabside1"
+                              - listitem [ref=f7e136]:
+                                - link "Recent" [ref=f7e137] [cursor=pointer]:
+                                  - /url: "#tabside2"
+                              - listitem [ref=f7e138]:
+                                - link "Comments" [ref=f7e139] [cursor=pointer]:
+                                  - /url: "#tabside3"
+                            - list [ref=f7e143]:
+                              - listitem [ref=f7e144]:
+                                - generic [ref=f7e145]:
+                                  - link "Auto+download+Driver+Executables+using+WebDriverManager" [ref=f7e147] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2020/04/auto-download-driver-executables-using.html
+                                    - img "Auto+download+Driver+Executables+using+WebDriverManager" [ref=f7e148]
+                                  - link "Auto download Driver Executables using WebDriverManager" [ref=f7e150] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2020/04/auto-download-driver-executables-using.html
+                              - listitem [ref=f7e151]:
+                                - generic [ref=f7e152]:
+                                  - link "Apache+maven" [ref=f7e154] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2019/09/maven-uninstallation-on-microsoft.html
+                                    - img "Apache+maven" [ref=f7e155]
+                                  - link "Maven uninstallation on Microsoft Windows" [ref=f7e157] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2019/09/maven-uninstallation-on-microsoft.html
+                              - listitem [ref=f7e158]:
+                                - generic [ref=f7e159]:
+                                  - link "Arrays%20(Single-dimensional)%20in%20Java" [ref=f7e161] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                                    - img "Arrays%20(Single-dimensional)%20in%20Java" [ref=f7e162]
+                                  - link "Arrays in Java" [ref=f7e164] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                              - listitem [ref=f7e165]:
+                                - generic [ref=f7e166]:
+                                  - link "31" [ref=f7e168] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                                    - img "31" [ref=f7e169]
+                                  - link "Write a java program to print the English Alphabet in Upper case and Lower case" [ref=f7e171] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                              - listitem [ref=f7e172]:
+                                - generic [ref=f7e173]:
+                                  - link "30" [ref=f7e175] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                                    - img "30" [ref=f7e176]
+                                  - link "Write a java program to print the factors of a given number" [ref=f7e178] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                            - text:     
+                          - generic [ref=f7e179]:
+                            - generic [ref=f7e180]:
+                              - heading "Archive" [level=2] [ref=f7e182]
+                              - combobox [ref=f7e186]:
+                                - option "Archive" [selected]
+                                - option "April (4)"
+                                - option "March (10)"
+                                - option "February (10)"
+                                - option "January (13)"
+                                - option "December (5)"
+                                - option "October (5)"
+                                - option "September (2)"
+                                - option "June (21)"
+                                - option "May (10)"
+                                - option "April (1)"
+                                - option "March (25)"
+                                - option "February (3)"
+                                - option "January (1)"
+                                - option "July (6)"
+                                - option "June (10)"
+                                - option "May (5)"
+                                - option "April (7)"
+                                - option "March (2)"
+                                - option "December (1)"
+                                - option "November (3)"
+                                - option "October (8)"
+                                - option "September (4)"
+                                - option "August (2)"
+                                - option "July (2)"
+                                - option "May (7)"
+                                - option "April (4)"
+                                - option "March (2)"
+                                - option "January (1)"
+                                - option "November (1)"
+                                - option "October (4)"
+                                - option "September (5)"
+                                - option "July (13)"
+                                - option "June (13)"
+                                - option "April (8)"
+                                - option "March (10)"
+                                - option "February (16)"
+                                - option "January (1)"
+                                - option "September (1)"
+                                - option "August (5)"
+                            - generic [ref=f7e187]:
+                              - heading "Tags" [level=2] [ref=f7e189]
+                              - generic [ref=f7e190]:
+                                - link ".NET" [ref=f7e192] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/.NET?&max-results=6
+                                - link "Apache POI" [ref=f7e194] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Apache%20POI?&max-results=6
+                                - link "AutomationTesting" [ref=f7e196] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/AutomationTesting?&max-results=6
+                                - link "Eclipse" [ref=f7e198] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Eclipse?&max-results=6
+                                - link "Java" [ref=f7e200] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Java?&max-results=6
+                                - link "Maven" [ref=f7e202] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Maven?&max-results=6
+                                - link "Selenium" [ref=f7e204] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Selenium?&max-results=6
+                                - link "Shorts" [ref=f7e206] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Shorts?&max-results=6
+                                - link "SQL" [ref=f7e208] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/SQL?&max-results=6
+                                - link "TechNews" [ref=f7e210] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/TechNews?&max-results=6
+                                - link "Testing" [ref=f7e212] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Testing?&max-results=6
+                                - link "TestNG" [ref=f7e214] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/TestNG?&max-results=6
+                                - link "Tutorials" [ref=f7e216] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Tutorials?&max-results=6
+                                - link "Web Automation" [ref=f7e218] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Web%20Automation?&max-results=6
+                                - link "Windows Automation" [ref=f7e220] [cursor=pointer]:
+                                  - /url: https://www.hyrtutorials.com/search/label/Windows%20Automation?&max-results=6
+                      - generic [ref=f7e222]:
+                        - generic [ref=f7e225]:
+                          - heading "Recent Tutorials" [level=2] [ref=f7e227]
+                          - generic [ref=f7e229]:
+                            - generic [ref=f7e230]:
+                              - link [ref=f7e231] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                              - generic [ref=f7e233]:
+                                - heading "Arrays in Java" [level=3] [ref=f7e234]:
+                                  - link "Arrays in Java" [ref=f7e235] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                                - text: Yada Giri ReddyApr 16, 2023
+                            - generic [ref=f7e236]:
+                              - link [ref=f7e237] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                              - generic [ref=f7e239]:
+                                - heading "Write a java program to print the English Alphabet in Upper case and Lower case" [level=3] [ref=f7e240]:
+                                  - link "Write a java program to print the English Alphabet in Upper case and Lower case" [ref=f7e241] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                                - text: Yada Giri ReddyApr 08, 2023
+                            - generic [ref=f7e242]:
+                              - link [ref=f7e243] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                              - generic [ref=f7e245]:
+                                - heading "Write a java program to print the factors of a given number" [level=3] [ref=f7e246]:
+                                  - link "Write a java program to print the factors of a given number" [ref=f7e247] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                                - text: Yada Giri ReddyApr 05, 2023
+                            - generic [ref=f7e248]:
+                              - link [ref=f7e249] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/04/factorial-of-a-given number.html
+                              - generic [ref=f7e251]:
+                                - heading "Write a java program to print the factorial of a given number" [level=3] [ref=f7e252]:
+                                  - link "Write a java program to print the factorial of a given number" [ref=f7e253] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/04/factorial-of-a-given number.html
+                                - text: Yada Giri ReddyApr 02, 2023
+                            - generic [ref=f7e254]:
+                              - link [ref=f7e255] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/2023/03/sumof-the-even-numbers-ranging-from-8-to-250-using-for-loop.html
+                              - generic [ref=f7e257]:
+                                - heading "Write a java program to print the sum of the even numbers ranging from 8 to 250 using for loop" [level=3] [ref=f7e258]:
+                                  - link "Write a java program to print the sum of the even numbers ranging from 8 to 250 using for loop" [ref=f7e259] [cursor=pointer]:
+                                    - /url: https://www.hyrtutorials.com/2023/03/sumof-the-even-numbers-ranging-from-8-to-250-using-for-loop.html
+                                - text: Yada Giri ReddyMar 30, 2023
+                        - generic [ref=f7e261]:
+                          - generic [ref=f7e262]:
+                            - heading "Total Pageviews" [level=2] [ref=f7e264]
+                            - generic [ref=f7e267]:
+                              - strong [ref=f7e269]: "1"
+                              - strong [ref=f7e272]: "5"
+                              - strong [ref=f7e275]: "1"
+                              - strong [ref=f7e278]: "1"
+                              - strong [ref=f7e281]: "8"
+                              - strong [ref=f7e284]: "3"
+                              - strong [ref=f7e287]: "5"
+                              - strong [ref=f7e290]: "8"
+                          - generic [ref=f7e292]:
+                            - heading [level=2] [ref=f7e294]
+                            - list [ref=f7e296]:
+                              - listitem [ref=f7e297]:
+                                - link "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)" [ref=f7e299] [cursor=pointer]:
+                                  - /url: https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html
+                                - text: "- 12/4/2025"
+                              - listitem [ref=f7e300]:
+                                - 'link "What is Blockchain: Everything You Need to Know (2025)" [ref=f7e302] [cursor=pointer]':
+                                  - /url: https://techncruncher.blogspot.com/2025/11/what-is-blockchain-everything-you-need.html
+                                - text: "- 11/24/2025"
+                              - listitem [ref=f7e303]:
+                                - link "Top 10 AI Tools That Will Transform Your Content Creation in 2025" [ref=f7e305] [cursor=pointer]:
+                                  - /url: https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html
+                                - text: "- 1/2/2025"
+                              - listitem [ref=f7e306]:
+                                - 'link "LimeWire AI Studio Review 2023: Details, Pricing & Features" [ref=f7e308] [cursor=pointer]':
+                                  - /url: https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html
+                                - text: "- 12/12/2023"
+                              - listitem [ref=f7e309]:
+                                - link "Top 10 AI Tools in 2023 That Will Make Your Life Easier" [ref=f7e311] [cursor=pointer]:
+                                  - /url: https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html
+                                - text: "- 1/26/2023"
+                        - generic [ref=f7e313]:
+                          - generic [ref=f7e314]:
+                            - heading "Connect With us" [level=2] [ref=f7e316]
+                            - list [ref=f7e318]:
+                              - listitem [ref=f7e319]:
+                                - link "" [ref=f7e320] [cursor=pointer]:
+                                  - /url: https://facebook.com/HYRTutorials
+                                  - generic [ref=f7e321]: 
+                              - listitem [ref=f7e322]:
+                                - link "" [ref=f7e323] [cursor=pointer]:
+                                  - /url: https://github.com/YadaGiriReddy/HYR-Tutorials
+                                  - generic [ref=f7e324]: 
+                              - listitem [ref=f7e325]:
+                                - link "" [ref=f7e326] [cursor=pointer]:
+                                  - /url: https://www.instagram.com/hyrtutorials
+                                  - generic [ref=f7e327]: 
+                              - listitem [ref=f7e328]:
+                                - link "" [ref=f7e329] [cursor=pointer]:
+                                  - /url: https://linkedin.com/company/hyrtutorials
+                                  - generic [ref=f7e330]: 
+                              - listitem [ref=f7e331]:
+                                - link "" [ref=f7e332] [cursor=pointer]:
+                                  - /url: https://t.me/hyrtutorials
+                                  - generic [ref=f7e333]: 
+                              - listitem [ref=f7e334]:
+                                - link "" [ref=f7e335] [cursor=pointer]:
+                                  - /url: https://youtube.com/hyrtutorials
+                                  - generic [ref=f7e336]: 
+                          - generic [ref=f7e337]:
+                            - heading "Categories" [level=2] [ref=f7e339]
+                            - generic [ref=f7e340]:
+                              - link "Tutorials" [ref=f7e342] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Tutorials?&max-results=6
+                              - link "Java" [ref=f7e344] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Java?&max-results=6
+                              - link "Testing" [ref=f7e346] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Testing?&max-results=6
+                              - link "AutomationTesting" [ref=f7e348] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/AutomationTesting?&max-results=6
+                              - link "Web Automation" [ref=f7e350] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Web%20Automation?&max-results=6
+                              - link "TechNews" [ref=f7e352] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/TechNews?&max-results=6
+                              - link "Selenium" [ref=f7e354] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Selenium?&max-results=6
+                              - link "Shorts" [ref=f7e356] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Shorts?&max-results=6
+                              - link "TestNG" [ref=f7e358] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/TestNG?&max-results=6
+                              - link "SQL" [ref=f7e360] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/SQL?&max-results=6
+                              - link "Eclipse" [ref=f7e362] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Eclipse?&max-results=6
+                              - link "Maven" [ref=f7e364] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Maven?&max-results=6
+                              - link "Apache POI" [ref=f7e366] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Apache%20POI?&max-results=6
+                              - link ".NET" [ref=f7e368] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/.NET?&max-results=6
+                              - link "Windows Automation" [ref=f7e370] [cursor=pointer]:
+                                - /url: https://www.hyrtutorials.com/search/label/Windows%20Automation?&max-results=6
+                      - generic [ref=f7e372]:
+                        - generic [ref=f7e373]:
+                          - text: Copyrights @ H Y R Tutorials - Designed by
+                          - link "Yada Giri Reddy" [ref=f7e374] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/in/hyadagirireddy/
+                        - generic [ref=f7e375]:
+                          - text: Crafted with  by
+                          - link "TemplatesYard" [ref=f7e376] [cursor=pointer]:
+                            - /url: http://www.templatesyard.com/
+                          - text: "| Distributed by"
+                          - link "Blogger Themes" [ref=f7e377] [cursor=pointer]:
+                            - /url: http://www.mybloggerthemes.com/
+                      - text: 
+                    - iframe [ref=f7e378]
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - heading "Support My Work" [level=2] [ref=e136]
+            - link "Buy me a coffee" [ref=e139] [cursor=pointer]:
+              - /url: https://buymeacoffee.com/yadagirireddy
+              - img [ref=e140]
+              - generic: Buy me a coffee
+          - generic [ref=e155]:
+            - heading "Subscribe to YouTube channels" [level=2] [ref=e157]
+            - generic [ref=e158]:
+              - iframe [ref=e160]:
+                - generic [ref=f8e2]:
+                  - link:
+                    - /url: /channel/UCzFPWBdClpZ9afmmyhho4Rg
+                    - img [ref=f8e6] [cursor=pointer]
+                  - link "H Y R Tutorials" [ref=f8e7] [cursor=pointer]:
+                    - /url: /channel/UCzFPWBdClpZ9afmmyhho4Rg
+                  - generic [ref=f8e8]:
+                    - button "YouTube" [ref=f8e9] [cursor=pointer]:
+                      - generic "YouTube" [ref=f8e11]
+                    - button "74K" [ref=f8e12]
+              - iframe [ref=e162]:
+                - generic [ref=f9e2]:
+                  - link:
+                    - /url: /channel/UC1Bbtdbpfert8leeKx2mssw
+                    - img [ref=f9e6] [cursor=pointer]
+                  - link "H Y R Tutorials - Telugu" [ref=f9e7] [cursor=pointer]:
+                    - /url: /channel/UC1Bbtdbpfert8leeKx2mssw
+                  - generic [ref=f9e8]:
+                    - button "YouTube" [ref=f9e9] [cursor=pointer]:
+                      - generic "YouTube" [ref=f9e11]
+                    - button "154K" [ref=f9e12]
+          - generic [ref=e163]:
+            - heading "Telegram" [level=2] [ref=e165]
+            - link "Join Telegram Channel" [ref=e167] [cursor=pointer]:
+              - /url: https://xn--r1a.click/hyrtutorials
+              - img [ref=e168]
+              - text: Join Telegram Channel
+          - heading "Facebook" [level=2] [ref=e173]
+          - generic [ref=e174]:
+            - heading "Twitter" [level=2] [ref=e176]
+            - iframe [ref=e178]:
+              - link "Follow @hyrtutorials" [ref=f15e4] [cursor=pointer]:
+                - /url: https://x.com/intent/follow?original_referer=https%3A%2F%2Fwww.hyrtutorials.com%2F&ref_src=twsrc%5Etfw%7Ctwcamp%5Ebuttonembed%7Ctwterm%5Efollow%7Ctwgr%5Ehyrtutorials&region=follow_link&screen_name=hyrtutorials
+                - generic [ref=f15e6]: Follow @hyrtutorials
+        - generic [ref=e179]:
+          - list [ref=e180]:
+            - listitem [ref=e181]:
+              - link "Popular" [ref=e182] [cursor=pointer]:
+                - /url: "#tabside1"
+            - listitem [ref=e183]:
+              - link "Recent" [ref=e184] [cursor=pointer]:
+                - /url: "#tabside2"
+            - listitem [ref=e185]:
+              - link "Comments" [ref=e186] [cursor=pointer]:
+                - /url: "#tabside3"
+          - list [ref=e190]:
+            - listitem [ref=e191]:
+              - generic [ref=e192]:
+                - link "Auto+download+Driver+Executables+using+WebDriverManager" [ref=e194] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2020/04/auto-download-driver-executables-using.html
+                  - img "Auto+download+Driver+Executables+using+WebDriverManager" [ref=e195]
+                - link "Auto download Driver Executables using WebDriverManager" [ref=e197] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2020/04/auto-download-driver-executables-using.html
+            - listitem [ref=e198]:
+              - generic [ref=e199]:
+                - link "Apache+maven" [ref=e201] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2019/09/maven-uninstallation-on-microsoft.html
+                  - img "Apache+maven" [ref=e202]
+                - link "Maven uninstallation on Microsoft Windows" [ref=e204] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2019/09/maven-uninstallation-on-microsoft.html
+            - listitem [ref=e205]:
+              - generic [ref=e206]:
+                - link "Arrays%20(Single-dimensional)%20in%20Java" [ref=e208] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+                  - img "Arrays%20(Single-dimensional)%20in%20Java" [ref=e209]
+                - link "Arrays in Java" [ref=e211] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+            - listitem [ref=e212]:
+              - generic [ref=e213]:
+                - link "31" [ref=e215] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+                  - img "31" [ref=e216]
+                - link "Write a java program to print the English Alphabet in Upper case and Lower case" [ref=e218] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+            - listitem [ref=e219]:
+              - generic [ref=e220]:
+                - link "30" [ref=e222] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+                  - img "30" [ref=e223]
+                - link "Write a java program to print the factors of a given number" [ref=e225] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+          - text:     
+        - generic [ref=e226]:
+          - generic [ref=e227]:
+            - heading "Archive" [level=2] [ref=e229]
+            - combobox [ref=e233]:
+              - option "Archive" [selected]
+              - option "April (4)"
+              - option "March (10)"
+              - option "February (10)"
+              - option "January (13)"
+              - option "December (5)"
+              - option "October (5)"
+              - option "September (2)"
+              - option "June (21)"
+              - option "May (10)"
+              - option "April (1)"
+              - option "March (25)"
+              - option "February (3)"
+              - option "January (1)"
+              - option "July (6)"
+              - option "June (10)"
+              - option "May (5)"
+              - option "April (7)"
+              - option "March (2)"
+              - option "December (1)"
+              - option "November (3)"
+              - option "October (8)"
+              - option "September (4)"
+              - option "August (2)"
+              - option "July (2)"
+              - option "May (7)"
+              - option "April (4)"
+              - option "March (2)"
+              - option "January (1)"
+              - option "November (1)"
+              - option "October (4)"
+              - option "September (5)"
+              - option "July (13)"
+              - option "June (13)"
+              - option "April (8)"
+              - option "March (10)"
+              - option "February (16)"
+              - option "January (1)"
+              - option "September (1)"
+              - option "August (5)"
+          - generic [ref=e234]:
+            - heading "Tags" [level=2] [ref=e236]
+            - generic [ref=e237]:
+              - link ".NET" [ref=e239] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/.NET?&max-results=6
+              - link "Apache POI" [ref=e241] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Apache%20POI?&max-results=6
+              - link "AutomationTesting" [ref=e243] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/AutomationTesting?&max-results=6
+              - link "Eclipse" [ref=e245] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Eclipse?&max-results=6
+              - link "Java" [ref=e247] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Java?&max-results=6
+              - link "Maven" [ref=e249] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Maven?&max-results=6
+              - link "Selenium" [ref=e251] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Selenium?&max-results=6
+              - link "Shorts" [ref=e253] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Shorts?&max-results=6
+              - link "SQL" [ref=e255] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/SQL?&max-results=6
+              - link "TechNews" [ref=e257] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/TechNews?&max-results=6
+              - link "Testing" [ref=e259] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Testing?&max-results=6
+              - link "TestNG" [ref=e261] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/TestNG?&max-results=6
+              - link "Tutorials" [ref=e263] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Tutorials?&max-results=6
+              - link "Web Automation" [ref=e265] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Web%20Automation?&max-results=6
+              - link "Windows Automation" [ref=e267] [cursor=pointer]:
+                - /url: https://www.hyrtutorials.com/search/label/Windows%20Automation?&max-results=6
+    - generic [ref=e269]:
+      - generic [ref=e272]:
+        - heading "Recent Tutorials" [level=2] [ref=e274]
+        - generic [ref=e276]:
+          - generic [ref=e277]:
+            - link [ref=e278] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+            - generic [ref=e280]:
+              - heading "Arrays in Java" [level=3] [ref=e281]:
+                - link "Arrays in Java" [ref=e282] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/arrays-in-java.html
+              - text: Yada Giri ReddyApr 16, 2023
+          - generic [ref=e283]:
+            - link [ref=e284] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+            - generic [ref=e286]:
+              - heading "Write a java program to print the English Alphabet in Upper case and Lower case" [level=3] [ref=e287]:
+                - link "Write a java program to print the English Alphabet in Upper case and Lower case" [ref=e288] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/print-the-English-Alphabet-in-Upper-case-and-Lower-case.html
+              - text: Yada Giri ReddyApr 08, 2023
+          - generic [ref=e289]:
+            - link [ref=e290] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+            - generic [ref=e292]:
+              - heading "Write a java program to print the factors of a given number" [level=3] [ref=e293]:
+                - link "Write a java program to print the factors of a given number" [ref=e294] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/factors-of-a-given-number.html
+              - text: Yada Giri ReddyApr 05, 2023
+          - generic [ref=e295]:
+            - link [ref=e296] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/2023/04/factorial-of-a-given number.html
+            - generic [ref=e298]:
+              - heading "Write a java program to print the factorial of a given number" [level=3] [ref=e299]:
+                - link "Write a java program to print the factorial of a given number" [ref=e300] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/04/factorial-of-a-given number.html
+              - text: Yada Giri ReddyApr 02, 2023
+          - generic [ref=e301]:
+            - link [ref=e302] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/2023/03/sumof-the-even-numbers-ranging-from-8-to-250-using-for-loop.html
+            - generic [ref=e304]:
+              - heading "Write a java program to print the sum of the even numbers ranging from 8 to 250 using for loop" [level=3] [ref=e305]:
+                - link "Write a java program to print the sum of the even numbers ranging from 8 to 250 using for loop" [ref=e306] [cursor=pointer]:
+                  - /url: https://www.hyrtutorials.com/2023/03/sumof-the-even-numbers-ranging-from-8-to-250-using-for-loop.html
+              - text: Yada Giri ReddyMar 30, 2023
+      - generic [ref=e308]:
+        - generic [ref=e309]:
+          - heading "Total Pageviews" [level=2] [ref=e311]
+          - generic [ref=e314]:
+            - strong [ref=e316]: "1"
+            - strong [ref=e319]: "5"
+            - strong [ref=e322]: "1"
+            - strong [ref=e325]: "1"
+            - strong [ref=e328]: "8"
+            - strong [ref=e331]: "3"
+            - strong [ref=e334]: "4"
+            - strong [ref=e337]: "1"
+        - generic [ref=e339]:
+          - heading [level=2] [ref=e341]
+          - list [ref=e343]:
+            - listitem [ref=e344]:
+              - link "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)" [ref=e346] [cursor=pointer]:
+                - /url: https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html
+              - text: "- 12/4/2025"
+            - listitem [ref=e347]:
+              - 'link "What is Blockchain: Everything You Need to Know (2025)" [ref=e349] [cursor=pointer]':
+                - /url: https://techncruncher.blogspot.com/2025/11/what-is-blockchain-everything-you-need.html
+              - text: "- 11/24/2025"
+            - listitem [ref=e350]:
+              - link "Top 10 AI Tools That Will Transform Your Content Creation in 2025" [ref=e352] [cursor=pointer]:
+                - /url: https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html
+              - text: "- 1/2/2025"
+            - listitem [ref=e353]:
+              - 'link "LimeWire AI Studio Review 2023: Details, Pricing & Features" [ref=e355] [cursor=pointer]':
+                - /url: https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html
+              - text: "- 12/12/2023"
+            - listitem [ref=e356]:
+              - link "Top 10 AI Tools in 2023 That Will Make Your Life Easier" [ref=e358] [cursor=pointer]:
+                - /url: https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html
+              - text: "- 1/26/2023"
+      - generic [ref=e360]:
+        - generic [ref=e361]:
+          - heading "Connect With us" [level=2] [ref=e363]
+          - list [ref=e365]:
+            - listitem [ref=e366]:
+              - link "" [ref=e367] [cursor=pointer]:
+                - /url: https://facebook.com/HYRTutorials
+                - generic [ref=e368]: 
+            - listitem [ref=e369]:
+              - link "" [ref=e370] [cursor=pointer]:
+                - /url: https://github.com/YadaGiriReddy/HYR-Tutorials
+                - generic [ref=e371]: 
+            - listitem [ref=e372]:
+              - link "" [ref=e373] [cursor=pointer]:
+                - /url: https://www.instagram.com/hyrtutorials
+                - generic [ref=e374]: 
+            - listitem [ref=e375]:
+              - link "" [ref=e376] [cursor=pointer]:
+                - /url: https://linkedin.com/company/hyrtutorials
+                - generic [ref=e377]: 
+            - listitem [ref=e378]:
+              - link "" [ref=e379] [cursor=pointer]:
+                - /url: https://t.me/hyrtutorials
+                - generic [ref=e380]: 
+            - listitem [ref=e381]:
+              - link "" [ref=e382] [cursor=pointer]:
+                - /url: https://youtube.com/hyrtutorials
+                - generic [ref=e383]: 
+        - generic [ref=e384]:
+          - heading "Categories" [level=2] [ref=e386]
+          - generic [ref=e387]:
+            - link "Tutorials" [ref=e389] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Tutorials?&max-results=6
+            - link "Java" [ref=e391] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Java?&max-results=6
+            - link "Testing" [ref=e393] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Testing?&max-results=6
+            - link "AutomationTesting" [ref=e395] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/AutomationTesting?&max-results=6
+            - link "Web Automation" [ref=e397] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Web%20Automation?&max-results=6
+            - link "TechNews" [ref=e399] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/TechNews?&max-results=6
+            - link "Selenium" [ref=e401] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Selenium?&max-results=6
+            - link "Shorts" [ref=e403] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Shorts?&max-results=6
+            - link "TestNG" [ref=e405] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/TestNG?&max-results=6
+            - link "SQL" [ref=e407] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/SQL?&max-results=6
+            - link "Eclipse" [ref=e409] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Eclipse?&max-results=6
+            - link "Maven" [ref=e411] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Maven?&max-results=6
+            - link "Apache POI" [ref=e413] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Apache%20POI?&max-results=6
+            - link ".NET" [ref=e415] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/.NET?&max-results=6
+            - link "Windows Automation" [ref=e417] [cursor=pointer]:
+              - /url: https://www.hyrtutorials.com/search/label/Windows%20Automation?&max-results=6
+    - generic [ref=e419]:
+      - generic [ref=e420]:
+        - text: Copyrights @ H Y R Tutorials - Designed by
+        - link "Yada Giri Reddy" [ref=e421] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/hyadagirireddy/
+      - generic [ref=e422]:
+        - text: Crafted with  by
+        - link "TemplatesYard" [ref=e423] [cursor=pointer]:
+          - /url: http://www.templatesyard.com/
+        - text: "| Distributed by"
+        - link "Blogger Themes" [ref=e424] [cursor=pointer]:
+          - /url: http://www.mybloggerthemes.com/
+    - text: 
+  - iframe [ref=e425]:
+    
+  - generic [ref=e426]:
+    - generic [ref=e427] [cursor=pointer]:
+      - img [ref=e429]
+      - link "Go to shopping options for Selenium Java Training" [ref=e431]: Selenium Java Training
+    - button "Close shopping anchor" [ref=e432]
+```
+
+# Test source
+
+```ts
+  287 | //task for prompt alert
+  288 | // import {test} from '@playwright/test';
+  289 | // test ('handling the prompt alert',async ({page}) => {
+  290 | //     await page.goto('https://the-internet.herokuapp.com/javascript_alerts');
+  291 | //     await page.waitForTimeout(7000);
+  292 | //     page.on('dialog',async(d) =>{
+  293 | //         console.log(d.message());
+  294 | //         console.log(d.type());
+  295 | //         if (d.type()==='alert'){
+  296 | //        await d.accept(); }
+  297 | //        else if (d.type()==='confirm'){
+  298 | //         await d.accept(); }
+  299 | //         else {
+  300 | //             await d.accept('karthick kumar');
+  301 | //         }
+  302 | //         });
+  303 | //     await page.locator('//button[@onclick="jsPrompt()"]').click();
+  304 | //     await page.waitForTimeout(5000);
+  305 | // });
+  306 |     
+  307 | 
+  308 | //DOM Page Alert
+  309 | // import{test} from '@playwright/test';
+  310 | // test('DOM Alert',async ({page}) =>{
+  311 | //     await page.goto ('https://www.flipkart.com/');
+  312 | //     try{
+  313 | //         await page.waitForselector('.b3wTlE',{timeout:5000})
+  314 | //         await page.getByRole ('button',{name:'✕'}).click();
+  315 | //         console.log('popup came');
+  316 | //     }
+  317 | //     catch
+  318 | //     {
+  319 | //         console.log('popup not come');
+  320 | //     }
+  321 | // });
+  322 | 
+  323 | 
+  324 | //frame
+  325 | // import{test} from '@playwright/test';
+  326 | // test.('frame',async ({page}) =>{
+  327 | //     await page.goto('https://www.globalsqa.com/demo-site/frames-and-windows/#iFrame');
+  328 | //     await page.waitForTimeout(4000);
+  329 | //     const frame1=await page.frameLocator('//iframe[@name="globalSqa"]');
+  330 | //     await frame1.locator('//img[@alt="JMeter Training"]').click();
+  331 | //     await page.waitForTimeout(4000);
+  332 | //     });
+  333 | 
+  334 | 
+  335 | 
+  336 | //Task : iframe1 ->click selenium
+  337 | // import {test} from '@playwright/test';
+  338 | // test('tutorial Iframe1',async ({page}) =>{
+  339 | // await page.goto('https://www.tutorialspoint.com/selenium/practice/frames.php');
+  340 | // const frame2=await page.frameLocator('(//iframe[@src="new-tab-sample.php"])[1]');
+  341 | // await page.waitForTimeout(4000);
+  342 | // await frame2.locator('(//a[@href="/selenium/index.htm"])').click();
+  343 | // await page.waitForTimeout(4000);
+  344 | // });
+  345 | 
+  346 | 
+  347 | 
+  348 | 
+  349 | //Task : iframe2 ->click selenium
+  350 | // import {test} from '@playwright/test';
+  351 | // test('tutorial Iframe2',async ({page}) =>{
+  352 | // await page.goto('https://www.tutorialspoint.com/selenium/practice/frames.php');
+  353 | // const frame3=await page.frameLocator('(//iframe[@src="new-tab-sample.php"])[2]');
+  354 | // await page.waitForTimeout(4000);
+  355 | // await frame3.locator('//a[@href="/selenium/index.htm"]').click();
+  356 | // await page.waitForTimeout(4000);
+  357 | // });
+  358 | 
+  359 | 
+  360 | 
+  361 | //Task : iframe =>click Manual Test Training Then click Mobile Application 
+  362 | // import {test} from '@playwright/test';
+  363 | // test('frame manual and mobile',async ({page}) =>{
+  364 | //     await page.goto ('https://www.globalsqa.com/demo-site/frames-and-windows/#iFrame');
+  365 | //     const frame4=await page.frameLocator('//iframe[@name="globalSqa"]');
+  366 | //     await frame4.locator('//img[@alt="Manual Online Testing Training"]').click();
+  367 | //     await page.waitForTimeout(4000);
+  368 | //     await frame4.locator ('//img[@alt="Mobile Application Testing Training"]').click();
+  369 | //     await page.waitForTimeout(4000);
+  370 | // });
+  371 | 
+  372 | //Ganesh Teached : Frame3->Inside Frame2 and fill the firstname 
+  373 | // import {test} from '@playwright/test';
+  374 | // test('nested frames',async ({page}) =>{
+  375 | //     await page.goto('https://www.hyrtutorials.com/p/frames-practice.html');
+  376 | //     const frame5 = await page.frameLocator('#frm3');
+  377 | //     const frame6=await frame5.frameLocator('#frm2');
+  378 | //     await page.waitForTimeout(3000);
+  379 | //     await frame6.locator('#firstName').fill('karthick');
+  380 | //     await page.waitForTimeout(4000);
+  381 | // });
+  382 | 
+  383 | 
+  384 | //task : Frame2 -> Enter all the details
+  385 | import {test} from '@playwright/test';
+  386 | test('Frame2 Enter all',async ({page}) =>{
+> 387 |     await page.goto('https://www.hyrtutorials.com/p/frames-practice.html');
+      |                ^ Error: page.goto: Test timeout of 30000ms exceeded.
+  388 |     await page.waitForTimeout(4000);
+  389 |     const frame7=await page.frameLocator('[id="frm2"]');
+  390 |     await frame7.locator('[placeholder="Enter First Name"]').fill('karthi');
+  391 |     await page.waitForTimeout(4000);
+  392 |     await frame7.locator('[id="malerb"]').check();
+  393 |     await frame7.locator('[id="englishchbx"]').check();
+  394 |      await page.waitForTimeout(4000);
+  395 |     await frame7.locator('[id="hindichbx"]').check();
+  396 |     await page.waitForTimeout(4000);
+  397 | });
+  398 | //Task : Go to Frame3 Then goto Inside frame1 and select single and multi Dropdown
+  399 |     // import {test} from '@playwright/test';
+  400 |     // test('Frame2 Enter all',async ({page}) =>{
+  401 |     //     await page.goto('https://www.hyrtutorials.com/p/frames-practice.html');
+  402 |     //     const frame9=await page.frameLocator('#frm3');
+  403 |     //     const frame9_1=await frame9.frameLocator('#frm1');
+  404 |     //     await frame9_1.locator('//select[@id="course"]',{index:0});
+  405 |     //     await frame9_1.locator('//select[@id="ide"]',[{index:0},{index:1}]);
+  406 |     //     await page.waitForTimeout(3000);
+  407 |     // });
+  408 | 
+  409 |     
+  410 | 
+  411 | 
+```
